@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="Abhiram Maheshwarapu — cybersecurity portfolio, SOC automation and security engineering" name="description"/>
+  <title>
+   Abhiram | Cyber Defense
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+  <script defer="" src="app.js">
+  </script>
+ </head>
+ <body>
+  <canvas aria-hidden="true" id="network">
+  </canvas>
+  <header>
+   <a class="brand" href="#home">
+    <span class="brand-badge">
+     <img alt="Abhiram Maheshwarapu" src="assets/avatar.png"/>
+    </span>
+    <span class="brand-name">
+     Abhiram
+     <em>
+      Maheshwarapu
+     </em>
+    </span>
+   </a>
+   <nav aria-label="Primary navigation" id="nav">
+    <a class="active" href="#about">
+     About
+    </a>
+    <a href="#skills">
+     Skills
+    </a>
+    <a href="#operations">
+     Projects
+    </a>
+    <a href="#badges">
+     Badges
+    </a>
+    <a href="#writing">
+     Writing
+    </a>
+    <a href="#contact">
+     Contact
+    </a>
+   </nav>
+   <div class="header-tools">
+    <button id="palette" title="Change accent">
+     ◐
+    </button>
+    <button aria-expanded="false" aria-label="Toggle navigation" id="menu">
+     ☰
+    </button>
+   </div>
+  </header>
+  <main>
+   <section class="hero" id="home">
+    <div class="hero-art">
+     <div aria-label="Interactive security objects" class="scene">
+      <div class="halo">
+      </div>
+      <button aria-label="Explore defense projects" class="artifact shield" data-jump="operations">
+       <svg viewbox="0 0 160 180">
+        <path d="M80 8 148 35 137 111Q125 151 80 173 35 151 23 111L12 35Z" fill="var(--panel)" stroke="currentColor" stroke-width="3">
+        </path>
+        <path d="M80 23 132 44 123 105Q114 137 80 155 46 137 37 105L28 44Z" fill="var(--panel-2)" stroke="currentColor">
+        </path>
+        <path d="m54 87 18 18 36-43" fill="none" stroke="currentColor" stroke-width="8">
+        </path>
+       </svg>
+       <span>
+        01 / DEFENSE
+       </span>
+      </button>
+      <button aria-label="Explore technical skills" class="artifact chip" data-jump="skills">
+       <svg viewbox="0 0 120 120">
+        <g stroke="currentColor" stroke-width="3">
+         <path d="M35 8V25M35 95V112M8 35H25M95 35H112">
+         </path>
+         <path d="M50 8V25M50 95V112M8 50H25M95 50H112">
+         </path>
+         <path d="M65 8V25M65 95V112M8 65H25M95 65H112">
+         </path>
+         <path d="M80 8V25M80 95V112M8 80H25M95 80H112">
+         </path>
+         <rect fill="var(--panel)" height="70" rx="8" width="70" x="25" y="25">
+         </rect>
+         <rect fill="var(--bg)" height="40" width="40" x="40" y="40">
+         </rect>
+        </g>
+        <text fill="currentColor" font-size="13" text-anchor="middle" x="60" y="65">
+         SEC
+        </text>
+       </svg>
+       <span>
+        02 / ARSENAL
+       </span>
+      </button>
+      <button aria-label="Open terminal" class="artifact shell" data-jump="terminal-lab">
+       <span>
+        ● ● ●
+       </span>
+       <code>
+        $ whoami
+        <br/>
+        &gt; defender
+        <br/>
+        $ status
+        <br/>
+        &gt; online_
+       </code>
+      </button>
+      <button aria-label="Explore badges and credentials" class="artifact radar" data-jump="badges">
+       <svg viewbox="0 0 120 120">
+        <g fill="none" stroke="currentColor">
+         <circle cx="60" cy="60" r="52">
+         </circle>
+         <circle cx="60" cy="60" r="35">
+         </circle>
+         <circle cx="60" cy="60" r="18">
+         </circle>
+         <path d="M8 60H112M60 8V112">
+         </path>
+        </g>
+        <path class="sweep" d="M60 60L60 8A52 52 0 0 1 112 60Z" fill="currentColor" opacity=".3">
+        </path>
+        <circle cx="81" cy="38" fill="currentColor" r="4">
+        </circle>
+       </svg>
+      </button>
+      <button aria-label="Jump to about profile" class="artifact hero-lock" data-jump="about">
+       <svg viewbox="0 0 110 120">
+        <path d="M32 52V37a23 23 0 0 1 46 0v15" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+        <rect x="18" y="52" width="74" height="54" rx="12" fill="var(--panel)" stroke="currentColor" stroke-width="3"/>
+        <circle cx="55" cy="75" r="7" fill="currentColor"/>
+        <path d="M55 81v12" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+       </svg>
+       <span>
+        03 / ACCESS
+       </span>
+      </button>
+      <button aria-label="Explore writing and walkthroughs" class="artifact hero-node" data-jump="writing">
+       <svg viewbox="0 0 120 120">
+        <polygon points="60,10 104,35 104,85 60,110 16,85 16,35" fill="var(--panel)" stroke="currentColor" stroke-width="2.5"/>
+        <polygon points="60,26 88,43 88,77 60,94 32,77 32,43" fill="var(--panel-2)" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="60" cy="60" r="10" fill="currentColor"/>
+        <path d="M60 10V26M104 35L88 43M104 85L88 77M60 110V94M16 85L32 77M16 35L32 43" stroke="currentColor" stroke-width="1.5"/>
+       </svg>
+       <span>
+        04 / INTEL
+       </span>
+      </button>
+      <div class="orb orb-one">
+      </div>
+      <div class="orb orb-two">
+      </div>
+      <div class="orb orb-three">
+      </div>
+     </div>
+     <small>
+      INTERACTIVE OBJECTS · MOVE YOUR POINTER
+     </small>
+    </div>
+    <div class="hero-copy">
+     <div class="eyebrow">
+      <i>
+      </i>
+      OPEN TO SECURITY OPPORTUNITIES
+     </div>
+     <p class="mono muted">
+      root@abhiram:~$ whoami
+     </p>
+     <h1>
+      Abhiram
+      <br/>
+      <em>
+       Maheshwarapu.
+      </em>
+     </h1>
+     <h2>
+      Engineering
+      <em id="rotating-word">
+       digital defense.
+      </em>
+     </h2>
+     <p>
+      Cybersecurity undergraduate focused on SOC automation, threat detection, vulnerability assessment and secure application development.
+     </p>
+     <div class="actions">
+      <a class="primary" href="#operations">
+       Explore operations ↗
+      </a>
+      <a class="secondary" href="https://drive.google.com/file/d/1aAv1JgxSSzE2qcCA96IN1pGdwK3diG7j/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+       Resume
+      </a>
+     </div>
+     <div class="social">
+      <a href="https://github.com/abhiram-711" target="_blank" rel="noopener noreferrer">
+       GitHub ↗
+      </a>
+      <a href="https://www.linkedin.com/in/abhiram-maheshwarapu/" target="_blank" rel="noopener noreferrer">
+       LinkedIn ↗
+      </a>
+      <a href="https://tryhackme.com/p/Abhirammaheshwarapu" target="_blank" rel="noopener noreferrer">
+       TryHackMe ↗
+      </a>
+      <a href="https://medium.com/@abhirammaheshwarapu114" target="_blank" rel="noopener noreferrer">
+       Medium ↗
+      </a>
+     </div>
+    </div>
+   </section>
+   <div class="ticker" aria-label="Core security tools and skills">
+    <div class="ticker-track">
+     <span class="ticker-pill"><i></i>Wazuh</span>
+     <span class="ticker-pill serif"><i></i>n8n</span>
+     <span class="ticker-pill"><i></i>Python</span>
+     <span class="ticker-pill serif"><i></i>Wireshark</span>
+     <span class="ticker-pill"><i></i>MITRE ATT&amp;CK</span>
+     <span class="ticker-pill serif"><i></i>Burp Suite</span>
+     <span class="ticker-pill"><i></i>Docker</span>
+     <span class="ticker-pill serif"><i></i>Metasploit</span>
+     <span class="ticker-pill"><i></i>Nmap</span>
+     <span class="ticker-pill serif"><i></i>Linux</span>
+     <span class="ticker-pill"><i></i>FastAPI</span>
+     <span class="ticker-pill serif"><i></i>Threat Intel</span>
+     <span class="ticker-pill" aria-hidden="true"><i></i>Wazuh</span>
+     <span class="ticker-pill serif" aria-hidden="true"><i></i>n8n</span>
+     <span class="ticker-pill" aria-hidden="true"><i></i>Python</span>
+     <span class="ticker-pill serif" aria-hidden="true"><i></i>Wireshark</span>
+     <span class="ticker-pill" aria-hidden="true"><i></i>MITRE ATT&amp;CK</span>
+     <span class="ticker-pill serif" aria-hidden="true"><i></i>Burp Suite</span>
+     <span class="ticker-pill" aria-hidden="true"><i></i>Docker</span>
+     <span class="ticker-pill serif" aria-hidden="true"><i></i>Metasploit</span>
+     <span class="ticker-pill" aria-hidden="true"><i></i>Nmap</span>
+     <span class="ticker-pill serif" aria-hidden="true"><i></i>Linux</span>
+     <span class="ticker-pill" aria-hidden="true"><i></i>FastAPI</span>
+     <span class="ticker-pill serif" aria-hidden="true"><i></i>Threat Intel</span>
+    </div>
+   </div>
+   <section class="about" id="about">
+    <div class="sectionhead">
+     <div>
+      <div class="eyebrow">
+       01 / THE HUMAN BEHIND THE SYSTEM
+      </div>
+      <h2>
+       Curiosity meets
+       <em>
+        defense.
+       </em>
+      </h2>
+     </div>
+     <div class="about-tabs" role="tablist" aria-label="About sections">
+      <button class="active" role="tab" aria-selected="true" data-about-tab="overview">
+       01 Overview
+      </button>
+      <button role="tab" aria-selected="false" data-about-tab="education">
+       02 Education
+      </button>
+      <button role="tab" aria-selected="false" data-about-tab="tryhackme">
+       03 TryHackMe
+      </button>
+     </div>
+    </div>
+    <div class="about-shell">
+     <div class="panel about-stage" id="about-stage" role="tabpanel" aria-live="polite">
+     </div>
+     <aside class="about-sidebar" aria-label="Quick profile selectors">
+      <button class="panel about-mini active" type="button" data-about-jump="overview">
+       <small>PROFILE</small>
+       <strong>Security Engineering</strong>
+       <span>SOC automation &amp; defense</span>
+      </button>
+      <button class="panel about-mini" type="button" data-about-jump="education">
+       <small>EDUCATION · 2023–2027</small>
+       <strong>SR University</strong>
+       <span>B.Tech CSE (Cybersecurity) · 7.47 GPA</span>
+      </button>
+      <button class="panel about-mini" type="button" data-about-jump="tryhackme">
+       <small>TRAINING PLATFORM</small>
+       <strong>TryHackMe · Top 6%</strong>
+       <span>72+ hands-on security labs</span>
+      </button>
+     </aside>
+    </div>
+    <div class="metrics">
+     <article>
+      <small>
+       ALERT NOISE REDUCTION
+      </small>
+      <strong>
+       89
+       <span>
+        %
+       </span>
+      </strong>
+      <p>
+       27 → 3 alerts · project test
+      </p>
+     </article>
+     <article>
+      <small>
+       SOAR WORKFLOW
+      </small>
+      <strong>
+       31
+       <span>
+        nodes
+       </span>
+      </strong>
+      <p>
+       Automated L1 triage
+      </p>
+     </article>
+     <article class="metric-link" data-about-jump="tryhackme" role="button" tabindex="0">
+      <small>
+       TRYHACKME RANK
+      </small>
+      <strong>
+       Top 6
+       <span>
+        %
+       </span>
+      </strong>
+      <p>
+       Résumé-reported ranking ↗
+      </p>
+     </article>
+     <article class="metric-link" data-about-jump="tryhackme" role="button" tabindex="0">
+      <small>
+       HANDS-ON LABS
+      </small>
+      <strong>
+       72
+       <span>
+        +
+       </span>
+      </strong>
+      <p>
+       Explore lab focus ↗
+      </p>
+     </article>
+    </div>
+   </section>
+   <section id="skills">
+    <div class="sectionhead">
+     <div>
+      <div class="eyebrow">
+       02 / TECHNICAL ARSENAL
+      </div>
+      <h2>
+       The technical
+       <em>
+        arsenal.
+       </em>
+      </h2>
+     </div>
+     <div aria-hidden="true" class="mini-scene skills-scene">
+      <button class="artifact mini-card mini-a" data-jump="terminal-lab" tabindex="-1" title="Open interactive shell">
+       <svg viewbox="0 0 110 80">
+        <rect x="4" y="4" width="102" height="72" rx="10" fill="var(--panel)" stroke="currentColor" stroke-width="2.2"/>
+        <circle cx="18" cy="17" r="3" fill="currentColor"/><circle cx="28" cy="17" r="3" fill="currentColor" opacity=".6"/><circle cx="38" cy="17" r="3" fill="currentColor" opacity=".35"/>
+        <path d="M18 38l12 9-12 9M38 56h26" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+       </svg>
+       <span>SHELL</span>
+      </button>
+      <button class="artifact mini-card mini-b" data-jump="operations" tabindex="-1" title="Jump to projects">
+       <svg viewbox="0 0 110 110">
+        <circle cx="55" cy="55" r="42" fill="var(--panel)" stroke="currentColor" stroke-width="2.2" stroke-dasharray="7 5"/>
+        <circle cx="55" cy="55" r="26" fill="var(--panel-2)" stroke="currentColor" stroke-width="2"/>
+        <path d="M55 21v12M55 77v12M21 55h12M77 55h12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+        <circle cx="55" cy="55" r="6" fill="currentColor"/>
+       </svg>
+       <span>SCAN</span>
+      </button>
+      <button class="artifact mini-card mini-c" data-jump="badges" tabindex="-1" title="Jump to badges">
+       <svg viewbox="0 0 100 110">
+        <path d="M28 48V34a22 22 0 0 1 44 0v14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+        <rect x="16" y="48" width="68" height="48" rx="10" fill="var(--panel)" stroke="currentColor" stroke-width="2.5"/>
+        <circle cx="50" cy="70" r="6" fill="currentColor"/>
+       </svg>
+       <span>VAULT</span>
+      </button>
+      <div class="orb mini-orb-1"></div>
+      <div class="orb mini-orb-2"></div>
+     </div>
+    </div>
+    <div class="skillgrid" id="skillgrid">
+    </div>
+    <article class="panel challenge">
+     <small>
+      INTERACTIVE LAB / 01
+     </small>
+     <h3>
+      Can you triage this alert?
+     </h3>
+     <p>
+      Simulated event: a workstation launches an encoded PowerShell command. What is the best initial analyst action?
+     </p>
+     <div class="quick">
+      <button data-answer="no">
+       Ignore the alert
+      </button>
+      <button data-answer="yes">
+       Inspect process context and corroborating logs
+      </button>
+      <button data-answer="no">
+       Delete all logs
+      </button>
+     </div>
+     <p id="challenge-result" role="status">
+      Choose an action.
+     </p>
+    </article>
+   </section>
+   <section id="operations">
+    <div class="sectionhead">
+     <div>
+      <div class="eyebrow">
+       03 / FIELD OPERATIONS
+      </div>
+      <h2>
+       Systems I have
+       <em>
+        built.
+       </em>
+      </h2>
+     </div>
+     <div aria-hidden="true" class="mini-scene ops-scene">
+      <button class="artifact mini-card ops-a" data-jump="simulate" tabindex="-1" title="Run alert triage simulator">
+       <svg viewbox="0 0 120 110">
+        <path d="M60 10 104 28 96 76Q86 98 60 108 34 98 24 76L16 28Z" fill="var(--panel)" stroke="currentColor" stroke-width="2.4"/>
+        <path d="M40 56l14 14 26-30" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+       </svg>
+       <span>SIEM</span>
+      </button>
+      <button class="artifact mini-card ops-b" data-jump="terminal-lab" tabindex="-1" title="Jump to interactive shell">
+       <svg viewbox="0 0 120 90">
+        <rect x="10" y="10" width="100" height="22" rx="6" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+        <rect x="10" y="38" width="100" height="22" rx="6" fill="var(--panel-2)" stroke="currentColor" stroke-width="2"/>
+        <rect x="10" y="66" width="100" height="16" rx="5" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+        <circle cx="24" cy="21" r="3" fill="currentColor"/><circle cx="24" cy="49" r="3" fill="currentColor"/>
+       </svg>
+       <span>SOAR</span>
+      </button>
+      <div class="orb mini-orb-1"></div>
+     </div>
+     <div class="filters">
+      <button class="active" data-filter="all">
+       All
+      </button>
+      <button data-filter="defense">
+       Blue team
+      </button>
+      <button data-filter="engineering">
+       Engineering
+      </button>
+     </div>
+    </div>
+    <div class="projectgrid" id="projects">
+    </div>
+    <div class="panel simulator">
+     <div class="sectionhead">
+      <div>
+       <div class="eyebrow">
+        INTERACTIVE LAB / SIMULATED DATA
+       </div>
+       <h3>
+        Alert triage simulator
+       </h3>
+      </div>
+      <button class="primary" id="simulate">
+       ▶ Run simulation
+      </button>
+     </div>
+     <div class="pipeline" id="pipeline">
+      <span>
+       01 Ingest
+      </span>
+      <span>
+       02 Deduplicate
+      </span>
+      <span>
+       03 Enrich
+      </span>
+      <span>
+       04 Score
+      </span>
+      <span>
+       05 Route
+      </span>
+     </div>
+     <div id="simlog" role="status">
+      Ready. Run a synthetic alert through the conceptual SOAR workflow.
+     </div>
+    </div>
+   </section>
+   <div class="panel console" id="terminal-lab">
+    <div class="paneltop">
+     <span>
+      ● ● ●
+     </span>
+     <span>
+      INTERACTIVE SHELL / LOCAL
+     </span>
+    </div>
+    <div id="output" role="log">
+     <p class="accent">
+      ABHIRAM OS v1.0 — portfolio shell
+     </p>
+     <p>
+      Session initialized. No external systems accessed.
+     </p>
+     <p>
+      Type
+      <b>
+       help
+      </b>
+      to explore.
+     </p>
+    </div>
+    <form id="terminal">
+     <label for="cmd">
+      visitor@sec:~$
+     </label>
+     <input aria-label="Terminal command" autocomplete="off" id="cmd" placeholder="help" spellcheck="false"/>
+     <button aria-label="Run command">
+      ↵
+     </button>
+    </form>
+    <div class="quick">
+     <button data-command="whoami">
+      whoami
+     </button>
+     <button data-command="projects">
+      projects
+     </button>
+     <button data-command="writing">
+      writing
+     </button>
+     <button data-command="scan">
+      scan
+     </button>
+     <button data-command="help">
+      help
+     </button>
+    </div>
+   </div>
+   <section id="badges">
+    <div class="sectionhead">
+     <div>
+      <div class="eyebrow">
+       04 / BADGES &amp; CREDENTIALS
+      </div>
+      <h2>
+       Evidence of
+       <em>
+        growth.
+       </em>
+      </h2>
+     </div>
+     <div aria-hidden="true" class="mini-scene badges-scene">
+      <div class="artifact mini-card badge-a">
+       <svg viewbox="0 0 110 120">
+        <circle cx="55" cy="46" r="32" fill="var(--panel)" stroke="currentColor" stroke-width="2.4"/>
+        <circle cx="55" cy="46" r="20" fill="var(--panel-2)" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M45 46l7 7 14-15M41 75l-7 33 21-10 21 10-7-33" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+       </svg>
+       <span>CERT</span>
+      </div>
+      <div class="artifact mini-card badge-b">
+       <svg viewbox="0 0 120 90">
+        <path d="M32 68h58a18 18 0 0 0 3-35 24 24 0 0 0-46-6 20 20 0 0 0-15 41Z" fill="var(--panel)" stroke="currentColor" stroke-width="2.4"/>
+        <path d="M52 50l7 7 13-14" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+       </svg>
+       <span>CLOUD</span>
+      </div>
+      <div class="orb mini-orb-1"></div>
+     </div>
+     <a class="secondary" href="https://drive.google.com/drive/folders/16T0wLif84TraAdrsG_RBW4pfwey4uSo3?usp=sharing" target="_blank" rel="noopener noreferrer">
+      Certificates folder ↗
+     </a>
+    </div>
+    <div class="intelgrid badgegrid">
+     <article class="panel content badge-card">
+      <small>
+       AMAZON WEB SERVICES
+      </small>
+      <h3>
+       AWS Certified Cloud Practitioner
+      </h3>
+      <p>
+       Validated foundational understanding of AWS Cloud architecture, security, pricing, and core services.
+      </p>
+      <a class="badge-link" href="https://drive.google.com/file/d/1h7lDFEddraqhVeDru5wqUBcWn6BlKV_b/view" target="_blank" rel="noopener noreferrer">
+       View certificate ↗
+      </a>
+     </article>
+     <article class="panel content badge-card">
+      <small>
+       SALESFORCE
+      </small>
+      <h3>
+       Salesforce Certified AI Associate
+      </h3>
+      <p>
+       Foundational AI capabilities, ethical AI principles, and CRM data application.
+      </p>
+      <a class="badge-link" href="https://drive.google.com/file/d/17d3TdWu4sPEeD-E6f66VPHwnWg6oAHhM/view" target="_blank" rel="noopener noreferrer">
+       View certificate ↗
+      </a>
+     </article>
+     <article class="panel content badge-card">
+      <small>
+       CISCO NETWORKING ACADEMY
+      </small>
+      <h3>
+       CCNA: Introduction to Networks
+      </h3>
+      <p>
+       IP addressing, Ethernet, routing, switching, and core network protocol fundamentals.
+      </p>
+      <a class="badge-link" href="https://drive.google.com/file/d/1qBpVR3Cz56q0imROpvGUvUMhEPAahG6A/view" target="_blank" rel="noopener noreferrer">
+       View certificate ↗
+      </a>
+     </article>
+     <article class="panel content badge-card">
+      <small>
+       CISCO CAREER PATH
+      </small>
+      <h3>
+       Junior Cybersecurity Analyst Career Path
+      </h3>
+      <p>
+       SOC operations, endpoint defense, threat monitoring, and vulnerability triage workflows.
+      </p>
+      <a class="badge-link" href="https://drive.google.com/file/d/1PWWn4St-2g2tZ_tbdugIyvp84BtdmTuQ/view" target="_blank" rel="noopener noreferrer">
+       View certificate ↗
+      </a>
+     </article>
+     <article class="panel content badge-card">
+      <small>
+       AWS ACADEMY
+      </small>
+      <h3>
+       AWS Academy Cloud Foundations
+      </h3>
+      <p>
+       Cloud architecture, core AWS services (EC2, S3, IAM), and cloud security fundamentals.
+      </p>
+      <a class="badge-link" href="https://drive.google.com/file/d/1LxSukAmbHDZ5k7Y6ih9mRdUbr8Yy2RwM/view" target="_blank" rel="noopener noreferrer">
+       View certificate ↗
+      </a>
+     </article>
+    </div>
+   </section>
+   <section id="writing">
+    <div class="sectionhead">
+     <div>
+      <div class="eyebrow">
+       05 / WRITING &amp; FIELD NOTES
+      </div>
+      <h2>
+       Articles &amp;
+       <em>
+        walkthroughs.
+       </em>
+      </h2>
+     </div>
+     <div aria-hidden="true" class="mini-scene writing-scene">
+      <div class="artifact mini-card write-a">
+       <svg viewbox="0 0 110 110">
+        <circle cx="55" cy="55" r="40" fill="var(--panel)" stroke="currentColor" stroke-width="2.2"/>
+        <ellipse cx="55" cy="55" rx="18" ry="40" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M15 55h80M22 36h66M22 74h66" fill="none" stroke="currentColor" stroke-width="1.5"/>
+       </svg>
+       <span>NET</span>
+      </div>
+      <div class="artifact mini-card write-b">
+       <svg viewbox="0 0 110 90">
+        <rect x="10" y="12" width="90" height="66" rx="10" fill="var(--panel)" stroke="currentColor" stroke-width="2.2"/>
+        <path d="M24 32h42M24 46h60M24 60h34" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+       </svg>
+       <span>NOTES</span>
+      </div>
+      <div class="orb mini-orb-1"></div>
+     </div>
+     <a class="secondary" href="https://medium.com/@abhirammaheshwarapu114" target="_blank" rel="noopener noreferrer">
+      Medium profile ↗
+     </a>
+    </div>
+    <div class="writinggrid" id="articles">
+    </div>
+   </section>
+   <section class="contact-section" id="contact">
+    <div aria-hidden="true" class="contact-floats">
+     <div class="mini-scene contact-left">
+      <div class="artifact mini-card c-radar">
+       <svg viewbox="0 0 120 120">
+        <g fill="none" stroke="currentColor">
+         <circle cx="60" cy="60" r="46" stroke-width="2"/>
+         <circle cx="60" cy="60" r="28" stroke-width="1.5"/>
+         <path d="M14 60h92M60 14v92" stroke-width="1.4"/>
+        </g>
+        <path class="sweep" d="M60 60L60 14A46 46 0 0 1 106 60Z" fill="currentColor" opacity=".28"/>
+        <circle cx="78" cy="40" r="4" fill="currentColor"/>
+       </svg>
+       <span>SIGNAL</span>
+      </div>
+      <div class="artifact mini-card c-key">
+       <svg viewbox="0 0 110 90">
+        <circle cx="34" cy="45" r="20" fill="var(--panel)" stroke="currentColor" stroke-width="2.6"/>
+        <circle cx="34" cy="45" r="7" fill="var(--bg)" stroke="currentColor" stroke-width="2"/>
+        <path d="M54 45h42M80 45v14M92 45v10" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+       </svg>
+       <span>PGP KEY</span>
+      </div>
+      <div class="orb mini-orb-1"></div>
+     </div>
+     <div class="mini-scene contact-right">
+      <div class="artifact mini-card c-mail">
+       <svg viewbox="0 0 120 90">
+        <rect x="10" y="14" width="100" height="62" rx="10" fill="var(--panel)" stroke="currentColor" stroke-width="2.4"/>
+        <path d="M12 20l48 32 48-32" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/>
+       </svg>
+       <span>ENCRYPTED</span>
+      </div>
+      <div class="artifact mini-card c-shield">
+       <svg viewbox="0 0 110 120">
+        <path d="M55 10 96 28 89 76Q80 98 55 108 30 98 21 76L14 28Z" fill="var(--panel)" stroke="currentColor" stroke-width="2.4"/>
+        <path d="m38 58 12 12 24-26" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+       </svg>
+       <span>SECURE</span>
+      </div>
+      <div class="orb mini-orb-2"></div>
+     </div>
+    </div>
+    <div class="contact-head">
+     <div class="eyebrow">
+      06 / ESTABLISH CONNECTION
+     </div>
+     <h2>
+      Let's
+      <em>
+       talk.
+      </em>
+     </h2>
+     <p>
+      Open to cybersecurity internships and early-career SOC &amp; detection engineering roles. I usually reply within a day.
+     </p>
+     <a class="contact-email" href="mailto:work.abhirammaheshwarapu@gmail.com">
+      work.abhirammaheshwarapu@gmail.com
+     </a>
+    </div>
+    <form class="panel contact-form" id="contact-form">
+     <input aria-hidden="true" autocomplete="off" name="botcheck" style="display:none" tabindex="-1" type="checkbox"/>
+     <div class="contact-row">
+      <input aria-label="Your name" id="contact-name" name="name" placeholder="Name" required="" type="text"/>
+      <input aria-label="Your email" id="contact-from" name="email" placeholder="Email" required="" type="email"/>
+     </div>
+     <input aria-label="Subject" id="contact-subject" name="subject" placeholder="Subject" required="" type="text"/>
+     <textarea aria-label="Message" id="contact-message" name="message" placeholder="Message" required="" rows="4"></textarea>
+     <div class="contact-actions">
+      <button class="primary" id="send-btn" type="submit">
+       Send message →
+      </button>
+      <button class="secondary" id="copy" type="button">
+       Copy email
+      </button>
+      <span class="mono muted" id="copystatus" role="status">
+      </span>
+     </div>
+    </form>
+    <div class="panel connect-bar">
+     <p class="connect-title">
+      <em>
+       Let's connect.
+      </em>
+     </p>
+     <div class="connect-links">
+      <a class="connect-github" href="https://github.com/abhiram-711" target="_blank" rel="noopener noreferrer">
+       <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="currentColor">
+        <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.76 2.69 1.25 3.35.95.1-.74.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.26 5.67.42.36.78 1.07.78 2.15v3.19c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+       </svg>
+       GitHub
+      </a>
+      <a class="connect-linkedin" href="https://www.linkedin.com/in/abhiram-maheshwarapu/" target="_blank" rel="noopener noreferrer">
+       <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="currentColor">
+        <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+       </svg>
+       LinkedIn
+      </a>
+     </div>
+    </div>
+   </section>
+  </main>
+  <footer>
+   © 2026 Abhiram Maheshwarapu
+   <span>
+    DESIGNED FOR DEFENSE / 001
+   </span>
+   <div class="signature" aria-label="Abhiram Maheshwarapu">
+    <div class="signature-track">
+     <span class="signature-item">Abhiram <em>Maheshwarapu.</em></span>
+     <span class="signature-item" aria-hidden="true">Abhiram <em>Maheshwarapu.</em></span>
+     <span class="signature-item" aria-hidden="true">Abhiram <em>Maheshwarapu.</em></span>
+     <span class="signature-item" aria-hidden="true">Abhiram <em>Maheshwarapu.</em></span>
+    </div>
+   </div>
+  </footer>
+  <dialog id="detail">
+   <button aria-label="Close details" id="close">
+    ×
+   </button>
+   <div id="detailbody">
+   </div>
+  </dialog>
+  <dialog id="sent-dialog" aria-labelledby="sent-title">
+   <button aria-label="Close confirmation" class="dialog-close" id="sent-close" type="button">
+    ×
+   </button>
+   <div class="sent-body">
+    <div aria-hidden="true" class="sent-art">
+     <svg viewBox="0 0 180 124" width="164" height="112">
+      <circle cx="90" cy="62" r="52" fill="none" stroke="currentColor" stroke-opacity=".22" stroke-width="1.4" stroke-dasharray="5 5"/>
+      <rect x="30" y="30" width="120" height="72" rx="12" fill="var(--panel-2)" stroke="currentColor" stroke-width="2.2"/>
+      <path d="M32 36l58 38 58-38" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+      <path d="M90 12l26 11-5 29q-6 14-21 20-15-6-21-20l-5-29Z" fill="var(--panel)" stroke="currentColor" stroke-width="2.2"/>
+      <path d="M80 41l7 7 14-15" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="22" cy="48" r="3" fill="currentColor" opacity=".8"/>
+      <circle cx="158" cy="76" r="3" fill="currentColor" opacity=".8"/>
+      <rect x="148" y="22" width="8" height="8" transform="rotate(45 152 26)" fill="currentColor" opacity=".6"/>
+     </svg>
+    </div>
+    <div class="eyebrow">
+     <i></i>
+     TRANSMISSION CONFIRMED
+    </div>
+    <h2 id="sent-title">
+     Message
+     <em>
+      delivered.
+     </em>
+    </h2>
+    <p class="sent-lead">
+     Your message was sent directly to <span class="accent">work.abhirammaheshwarapu@gmail.com</span>.
+    </p>
+    <button class="primary" id="sent-done" type="button">
+     Done
+    </button>
+   </div>
+  </dialog>
+  <dialog id="command-dialog">
+   <form method="dialog">
+    <button aria-label="Close command palette">
+     ×
+    </button>
+   </form>
+   <h2>
+    Navigate workspace
+   </h2>
+   <input aria-label="Search sections" id="command-search" placeholder="Search sections"/>
+   <div id="command-results">
+   </div>
+  </dialog>
+  <div aria-hidden="true" id="progress">
+  </div>
+ </body>
+</html>

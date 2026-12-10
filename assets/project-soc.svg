@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="AI SOC Automation Pipeline visualization">
+  <defs>
+    <radialGradient id="bg-glow" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#141a36"/>
+      <stop offset="55%" stop-color="#0a0e1d"/>
+      <stop offset="100%" stop-color="#060811"/>
+    </radialGradient>
+    <radialGradient id="core-aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.45"/>
+      <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#060811" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="left-aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="right-aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4ef2b8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#4ef2b8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass-card" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="glass-stroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0e7ff" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#a78bfa" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="stream-cyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.1"/>
+      <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="stream-violet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.95"/>
+      <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#4ef2b8" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="prism-face-1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c4b5fd" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#1e1b4b" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="prism-face-2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.65"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="soft-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="14" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="grid-fade" cx="50%" cy="50%" r="55%">
+      <stop offset="35%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="grid-mask">
+      <rect width="1280" height="720" fill="url(#grid-fade)"/>
+    </mask>
+  </defs>
+
+  <!-- Backdrop & perspective floor glow -->
+  <rect width="1280" height="720" fill="url(#bg-glow)"/>
+  <g mask="url(#grid-mask)">
+    <rect width="1280" height="720" fill="url(#grid)"/>
+  </g>
+  <ellipse cx="640" cy="360" rx="340" ry="260" fill="url(#core-aura)"/>
+  <ellipse cx="220" cy="360" rx="220" ry="220" fill="url(#left-aura)"/>
+  <ellipse cx="1060" cy="360" rx="220" ry="220" fill="url(#right-aura)"/>
+
+  <!-- Left telemetry stream cards (SIEM Ingestion) -->
+  <g transform="translate(86, 140)">
+    <rect width="205" height="92" rx="14" fill="url(#glass-card)" stroke="url(#glass-stroke)" stroke-width="1.4"/>
+    <circle cx="28" cy="28" r="6" fill="#38bdf8" filter="url(#glow)"/>
+    <rect x="46" y="23" width="84" height="8" rx="4" fill="#e2e8f0" fill-opacity="0.35"/>
+    <rect x="22" y="48" width="158" height="7" rx="3.5" fill="#38bdf8" fill-opacity="0.3"/>
+    <rect x="22" y="64" width="112" height="7" rx="3.5" fill="#a78bfa" fill-opacity="0.28"/>
+  </g>
+  <g transform="translate(64, 314)">
+    <rect width="225" height="92" rx="14" fill="url(#glass-card)" stroke="url(#glass-stroke)" stroke-width="1.4"/>
+    <circle cx="28" cy="28" r="6" fill="#fb7185" filter="url(#glow)"/>
+    <rect x="46" y="23" width="102" height="8" rx="4" fill="#e2e8f0" fill-opacity="0.45"/>
+    <rect x="22" y="48" width="176" height="7" rx="3.5" fill="#38bdf8" fill-opacity="0.42"/>
+    <rect x="22" y="64" width="134" height="7" rx="3.5" fill="#a78bfa" fill-opacity="0.35"/>
+  </g>
+  <g transform="translate(86, 488)">
+    <rect width="205" height="92" rx="14" fill="url(#glass-card)" stroke="url(#glass-stroke)" stroke-width="1.4"/>
+    <circle cx="28" cy="28" r="6" fill="#a78bfa" filter="url(#glow)"/>
+    <rect x="46" y="23" width="90" height="8" rx="4" fill="#e2e8f0" fill-opacity="0.35"/>
+    <rect x="22" y="48" width="152" height="7" rx="3.5" fill="#a78bfa" fill-opacity="0.32"/>
+    <rect x="22" y="64" width="124" height="7" rx="3.5" fill="#38bdf8" fill-opacity="0.25"/>
+  </g>
+
+  <!-- Telemetry paths converging through Deduplication Filter Rings -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 291 186 C 390 186, 405 330, 505 346" stroke="url(#stream-cyan)" stroke-width="2.6" filter="url(#glow)"/>
+    <path d="M 289 360 C 375 360, 420 360, 505 360" stroke="url(#stream-cyan)" stroke-width="3.2" filter="url(#glow)"/>
+    <path d="M 291 534 C 390 534, 405 390, 505 374" stroke="url(#stream-cyan)" stroke-width="2.6" filter="url(#glow)"/>
+  </g>
+
+  <!-- Deduplication rings -->
+  <g transform="translate(425, 360)">
+    <ellipse cx="0" cy="0" rx="22" ry="76" fill="none" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1.5"/>
+    <ellipse cx="0" cy="0" rx="14" ry="52" fill="none" stroke="#a78bfa" stroke-opacity="0.7" stroke-width="1.8" filter="url(#glow)"/>
+    <circle cx="0" cy="-52" r="4" fill="#38bdf8" filter="url(#glow)"/>
+    <circle cx="0" cy="52" r="4" fill="#a78bfa" filter="url(#glow)"/>
+  </g>
+
+  <!-- Central AI Orchestration Prism & Orbit Rings -->
+  <g transform="translate(640, 360)">
+    <circle cx="0" cy="0" r="158" fill="none" stroke="#a78bfa" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="6 8"/>
+    <circle cx="0" cy="0" r="132" fill="none" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1.4"/>
+    <ellipse cx="0" cy="0" rx="144" ry="56" transform="rotate(-24)" fill="none" stroke="#a78bfa" stroke-opacity="0.38" stroke-width="1.4"/>
+    <ellipse cx="0" cy="0" rx="144" ry="56" transform="rotate(24)" fill="none" stroke="#38bdf8" stroke-opacity="0.34" stroke-width="1.4"/>
+
+    <!-- Outer glass hexagon -->
+    <polygon points="0,-108 94,-54 94,54 0,108 -94,54 -94,-54" fill="url(#prism-face-1)" stroke="url(#glass-stroke)" stroke-width="2" filter="url(#soft-glow)"/>
+    <!-- Faceted inner planes -->
+    <polygon points="0,-108 94,-54 0,0" fill="url(#prism-face-2)" stroke="#e0e7ff" stroke-opacity="0.32" stroke-width="1.2"/>
+    <polygon points="0,-108 -94,-54 0,0" fill="url(#prism-face-1)" stroke="#e0e7ff" stroke-opacity="0.25" stroke-width="1.2"/>
+    <polygon points="94,-54 94,54 0,0" fill="#0f172a" fill-opacity="0.45" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.2"/>
+    <polygon points="-94,-54 -94,54 0,0" fill="#1e1b4b" fill-opacity="0.45" stroke="#a78bfa" stroke-opacity="0.35" stroke-width="1.2"/>
+    <polygon points="0,108 94,54 0,0" fill="url(#prism-face-2)" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="1.2"/>
+    <polygon points="0,108 -94,54 0,0" fill="url(#prism-face-1)" stroke="#a78bfa" stroke-opacity="0.3" stroke-width="1.2"/>
+
+    <!-- Glowing neural wave core -->
+    <path d="M -54 0 C -28 -36, -12 36, 0 0 C 12 -36, 28 36, 54 0" fill="none" stroke="#38bdf8" stroke-width="3" filter="url(#glow)"/>
+    <path d="M -54 6 C -26 32, -8 -28, 0 0 C 10 28, 28 -30, 54 -4" fill="none" stroke="#a78bfa" stroke-width="2.5" filter="url(#glow)"/>
+    <circle cx="0" cy="0" r="10" fill="#ffffff" fill-opacity="0.92" filter="url(#glow)"/>
+
+    <!-- Orbiting enrichment satellite nodes -->
+    <circle cx="-118" cy="-84" r="7" fill="#38bdf8" filter="url(#glow)"/>
+    <circle cx="122" cy="-76" r="7" fill="#a78bfa" filter="url(#glow)"/>
+    <circle cx="116" cy="84" r="7" fill="#4ef2b8" filter="url(#glow)"/>
+    <circle cx="-118" cy="80" r="6" fill="#a78bfa" filter="url(#glow)"/>
+  </g>
+
+  <!-- Right outbound routing paths (Threat Intel Enrichment & Incident Routing) -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 734 334 C 840 310, 860 198, 982 198" stroke="url(#stream-violet)" stroke-width="2.8" filter="url(#glow)"/>
+    <path d="M 734 360 C 835 360, 880 360, 982 360" stroke="url(#stream-violet)" stroke-width="3.2" filter="url(#glow)"/>
+    <path d="M 734 386 C 840 410, 860 522, 982 522" stroke="url(#stream-violet)" stroke-width="2.8" filter="url(#glow)"/>
+  </g>
+
+  <!-- Threat intel enrichment nodes on outbound curves -->
+  <g transform="translate(860, 260)">
+    <circle cx="0" cy="0" r="18" fill="#0f172a" stroke="#38bdf8" stroke-width="1.8" filter="url(#glow)"/>
+    <circle cx="0" cy="0" r="6" fill="#38bdf8"/>
+  </g>
+  <g transform="translate(876, 360)">
+    <circle cx="0" cy="0" r="20" fill="#0f172a" stroke="#a78bfa" stroke-width="1.8" filter="url(#glow)"/>
+    <circle cx="0" cy="0" r="7" fill="#a78bfa"/>
+  </g>
+  <g transform="translate(860, 460)">
+    <circle cx="0" cy="0" r="18" fill="#0f172a" stroke="#4ef2b8" stroke-width="1.8" filter="url(#glow)"/>
+    <circle cx="0" cy="0" r="6" fill="#4ef2b8"/>
+  </g>
+
+  <!-- Right routed incident cards -->
+  <g transform="translate(982, 152)">
+    <rect width="218" height="92" rx="16" fill="url(#glass-card)" stroke="url(#glass-stroke)" stroke-width="1.4"/>
+    <rect x="20" y="22" width="44" height="12" rx="6" fill="#38bdf8" fill-opacity="0.85" filter="url(#glow)"/>
+    <rect x="74" y="24" width="96" height="8" rx="4" fill="#e2e8f0" fill-opacity="0.45"/>
+    <rect x="20" y="48" width="168" height="8" rx="4" fill="#38bdf8" fill-opacity="0.32"/>
+    <rect x="20" y="65" width="118" height="8" rx="4" fill="#94a3b8" fill-opacity="0.28"/>
+  </g>
+  <g transform="translate(982, 314)">
+    <rect width="226" height="92" rx="16" fill="url(#glass-card)" stroke="#4ef2b8" stroke-opacity="0.55" stroke-width="1.6"/>
+    <rect x="20" y="22" width="54" height="12" rx="6" fill="#4ef2b8" fill-opacity="0.92" filter="url(#glow)"/>
+    <rect x="84" y="24" width="110" height="8" rx="4" fill="#ffffff" fill-opacity="0.55"/>
+    <rect x="20" y="48" width="176" height="8" rx="4" fill="#4ef2b8" fill-opacity="0.35"/>
+    <rect x="20" y="65" width="136" height="8" rx="4" fill="#a78bfa" fill-opacity="0.32"/>
+  </g>
+  <g transform="translate(982, 476)">
+    <rect width="218" height="92" rx="16" fill="url(#glass-card)" stroke="url(#glass-stroke)" stroke-width="1.4"/>
+    <rect x="20" y="22" width="44" height="12" rx="6" fill="#a78bfa" fill-opacity="0.88" filter="url(#glow)"/>
+    <rect x="74" y="24" width="102" height="8" rx="4" fill="#e2e8f0" fill-opacity="0.45"/>
+    <rect x="20" y="48" width="164" height="8" rx="4" fill="#a78bfa" fill-opacity="0.32"/>
+    <rect x="20" y="65" width="122" height="8" rx="4" fill="#38bdf8" fill-opacity="0.26"/>
+  </g>
+</svg>
