@@ -397,7 +397,7 @@ const aboutViews = {
         eyebrow: '02 / EDUCATION · 2023–2027',
         title: 'SR University — B.Tech CSE (Cybersecurity)',
         copy: 'Warangal, India · Undergraduate specialization in cybersecurity engineering, network defense, and systems architecture.',
-        meter: { label: 'Academic Standing', value: '7.47 / 10 GPA', width: 74.7 },
+        meter: { label: 'Academic Standing', value: '7.65 / 10 GPA', width: 74.7 },
         pills: [
             { label: 'SOC & SIEM', note: 'Applied academic security foundations to Wazuh SIEM deployment and automated SOAR pipelines.' },
             { label: 'Networking', note: 'Core TCP/IP protocols, packet inspection with Wireshark, and Cisco Introduction to Networks.' },
